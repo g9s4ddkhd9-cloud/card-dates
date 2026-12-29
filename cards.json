@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-29",
   "cards": [
-    { "name": "Citi", "due": "2026-12-31", "dueEnd": null, "estimate": false },
-    { "name": "BOC", "due": "2027-01-04", "dueEnd": "2027-01-05", "estimate": true },
-    { "name": "Standard Chartered", "due": "2027-01-05", "dueEnd": "2027-01-07", "estimate": true }
+    {
+      "due": "2026-12-31",
+      "dueEnd": null,
+      "estimate": false,
+      "name": "Citi"
+    },
+    {
+      "due": "2027-01-04",
+      "dueEnd": "2027-01-05",
+      "estimate": true,
+      "name": "BOC"
+    },
+    {
+      "due": "2027-01-05",
+      "dueEnd": "2027-01-07",
+      "estimate": true,
+      "name": "Standard Chartered"
+    },
+    {
+      "due": "2027-01-22",
+      "dueEnd": "2027-01-24",
+      "estimate": true,
+      "name": "DBS"
+    }
   ]
 }
